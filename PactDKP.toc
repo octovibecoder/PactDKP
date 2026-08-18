@@ -1,0 +1,18 @@
+## Interface: 11200
+## Title: PactDKP
+## Title-ruRU: PactDKP |cff66ccffСоюз DKP|r
+## Notes: Multi-guild DKP. Stored in home-guild officer notes, shown in raid.
+## Notes-ruRU: DKP для союза гильдий. Хранится в офицерских заметках, в рейде видят все.
+## Author: PactDKP
+## Version: 2.0.8
+## SavedVariables: PactDKP_DB
+## SavedVariablesPerCharacter: PactDKP_Char
+
+Locale.lua
+Util.lua
+Pact.lua
+Guild.lua
+Comm.lua
+Raid.lua
+UI.lua
+PactDKP.lua
